@@ -13,7 +13,7 @@
 # How to ?
 1. Подготавливаем IDE (VisualStudio, Eclipse, etc)
 2. В проекте создаем заголовочный файл '.h': my_focking_figure.h (https://gist.github.com/BeYkeRYkt/57218f4e0934861ae372c95eadfda26e)
-3. В файле Factory.cpp находим функцию 'AddObject()' и меняем строки в блоке 'switch' с нужными подключением наших фигур
+3. В файле Factory.cpp находим функцию 'AddObject()' и меняем строки в блоке 'switch' с нужными подключениями наших фигур
 
 Было:
 
